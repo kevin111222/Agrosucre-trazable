@@ -1,0 +1,82 @@
+[{
+  "_id": {
+    "$oid": "6b077bff299d583d36fe99a5"
+  },
+  "id_lote": 1,
+  "codigo_lote": "AGRO-LOTE-001",
+  "productor": {
+    "id_productor": 1,
+    "nombre": "Productor 1 Apellido 1"
+  },
+  "producto": "Maiz",
+  "finca": "Finca La Esperanza 1",
+  "ubicacion": {
+    "municipio": "Sincelejo",
+    "departamento": "Sucre"
+  },
+  "trazabilidad": {
+    "fecha_siembra": "2025-01-15",
+    "fecha_cosecha": "2025-05-02",
+    "cantidad_cosechada_kg": 458,
+    "estado": "DISPONIBLE"
+  },
+  "certificaciones": [
+    "Buenas Practicas Agricolas"
+  ],
+  "observaciones": "Documento de prueba academica"
+},
+{
+  "_id": {
+    "$oid": "6b077c17299d583d36fe99a7"
+  },
+  "id_lote": 2,
+  "codigo_lote": "AGRO-LOTE-002",
+  "productor": {
+    "id_productor": 2,
+    "nombre": "Productor 2 Apellido 2"
+  },
+  "producto": "Yuca",
+  "finca": "Finca La Esperanza 2",
+  "ubicacion": {
+    "municipio": "Sincelejo",
+    "departamento": "Sucre"
+  },
+  "trazabilidad": {
+    "fecha_siembra": "2025-02-10",
+    "fecha_cosecha": "2025-06-10",
+    "cantidad_cosechada_kg": 466,
+    "estado": "DISPONIBLE"
+  },
+  "certificaciones": [
+    "Buenas Practicas Agricolas",
+    "Produccion Sostenible"
+  ],
+  "observaciones": "Segundo documento de prueba academica"
+},
+{
+  "_id": {
+    "$oid": "6b077c3e299d583d36fe99a9"
+  },
+  "id_lote": 3,
+  "codigo_lote": "AGRO-LOTE-003",
+  "productor": {
+    "id_productor": 3,
+    "nombre": "Productor 3 Apellido 3"
+  },
+  "producto": "Ñame",
+  "finca": "Finca La Esperanza 3",
+  "ubicacion": {
+    "municipio": "Sincelejo",
+    "departamento": "Sucre"
+  },
+  "trazabilidad": {
+    "fecha_siembra": "2025-03-12",
+    "fecha_cosecha": "2025-07-15",
+    "cantidad_cosechada_kg": 474,
+    "estado": "DISPONIBLE"
+  },
+  "certificaciones": [
+    "Produccion Sostenible"
+  ],
+  "observaciones": "Tercer documento de prueba academica"
+}]
